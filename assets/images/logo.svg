@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="128" viewBox="0 0 512 128">
+  <rect width="128" height="128" fill="#3F51B5" rx="20" ry="20" />
+  <path d="M64 32 L96 48 L96 80 L64 96 L32 80 L32 48 Z" fill="#FFFFFF" />
+  <circle cx="64" cy="64" r="12" fill="#3F51B5" />
+  <path d="M64 32 L32 48 M64 32 L96 48 M32 80 L32 48 M96 80 L96 48 M32 80 L64 96 M96 80 L64 96" stroke="#3F51B5" stroke-width="3" />
+  
+  <text x="148" y="80" font-family="Arial" font-size="48" font-weight="bold" fill="#3F51B5">CTF Events</text>
+</svg> 
