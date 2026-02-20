@@ -2,6 +2,16 @@
 
 A mobile application for tracking and managing Capture The Flag (CTF) cybersecurity competitions.
 
+## Screenshots
+
+|                Home Screen                 |                         Event Details                         |                      Bookmarks                       |                     Profile                      |
+| :----------------------------------------: | :-----------------------------------------------------------: | :--------------------------------------------------: | :----------------------------------------------: |
+| ![Home](screenshots/home_screen-light.jpg) | ![Event Details](screenshots/events_details_screen-light.jpg) | ![Bookmarks](screenshots/Bookmarks_screen-light.jpg) | ![Profile](screenshots/profile_screen-light.jpg) |
+
+## Website
+
+🌐 [abidiahmed.com/projects/ctf-events](https://abidiahmed.com/projects/ctf-events/)
+
 ## Features
 
 - **Event Tracking**: Browse upcoming and ongoing CTF events
@@ -21,27 +31,28 @@ A mobile application for tracking and managing Capture The Flag (CTF) cybersecur
 ### Installation
 
 1. Clone the repository
+
 ```
 git clone https://github.com/yourusername/ctf_compass.git
 ```
 
 2. Navigate to the project directory
+
 ```
 cd ctf_compass
 ```
 
 3. Install dependencies
+
 ```
 flutter pub get
 ```
 
 4. Run the app
+
 ```
 flutter run
 ```
-
-## AdMob Integration
-- implementedin
 
 ## Acknowledgments
 
